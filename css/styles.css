@@ -287,7 +287,8 @@ a { color: inherit; text-decoration: none; }
   padding-right: clamp(1.25rem, 4vw, 3.5rem);
 }
 
-.stage-head { margin-bottom: 2.5rem; max-width: 60ch; }
+.stage-head { margin-bottom: 2.5rem; max-width: var(--max-width); }
+.stage-head .stage-sub { max-width: 60ch; }
 .stage-tag {
   font-family: var(--font-mono);
   font-size: 0.78rem;
