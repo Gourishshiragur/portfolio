@@ -8,9 +8,9 @@ A scrollspy "pipeline rail" tracks your position down the page.
 No build step, no framework, no backend — plain HTML/CSS/JS, deployable free on GitHub Pages
 in about two minutes.
 
-## 1. Add your resume PDF
+## 1.  resume PDF
 
-Drop your resume as `assets/resume.pdf` (replacing `assets/RESUME_PLACEHOLDER.txt`). The
+ resume as `assets/resume.pdf` (replacing `assets/RESUME_PLACEHOLDER.txt`). The
 "Download Résumé" buttons already point at that path.
 
 ## 2. Preview locally
